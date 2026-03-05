@@ -1,0 +1,16 @@
+[general]
+import = [
+  "~/.config/alacritty/themes/themes/dracula.toml"
+]
+
+[font]
+builtin_box_drawing = true
+size = 16
+
+[font.normal]
+family = "Lilex Nerd Font"
+style = "Regular"
+
+[window]
+opacity = 1
+dimensions = { columns = 100, lines = 30 }
